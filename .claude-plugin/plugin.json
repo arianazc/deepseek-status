@@ -1,0 +1,6 @@
+{
+  "name": "deepseek-status",
+  "version": "0.11.0",
+  "description": "Four-line DeepSeek status via statusLine: model/context/cache/cost/output speed, current conversation turns/compactions, today's global counters, and concise current-state advice.",
+  "types": "./types/index.d.ts"
+}
